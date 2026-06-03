@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book a Room — Neon Palms Hotel, Kochi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='24'%3E🌴%3C/text%3E%3C/svg%3E"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body data-page="book">
+
+<div id="site-nav"></div>
+<main id="main">
+
+<header class="page-hero has-bg-book">
+  <div class="page-hero-grid"></div>
+  <nav class="breadcrumb reveal"><a href="index.html">Home</a> / <span>Book</span></nav>
+  <span class="section-tag reveal">Reservations</span>
+  <h1 class="section-title reveal">Book Your Stay</h1>
+  <p class="section-desc reveal">Select dates, choose your room, and confirm in minutes.</p>
+</header>
+
+<section style="padding-top:20px">
+  <div class="container">
+    <div class="book-steps reveal">
+      <div class="book-step active">1. Dates</div>
+      <div class="book-step">2. Room</div>
+      <div class="book-step">3. Confirm</div>
+    </div>
+
+    <div class="book-layout">
+      <div>
+        <form id="bookForm">
+          <!-- Step 1: Dates -->
+          <div class="book-step-panel" data-step="1">
+            <h3 style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:#ffffff;margin-bottom:20px">Your Dates</h3>
+            <div class="form-row">
+              <div class="form-group"><label for="bookCheckin">Check-in</label><input type="date" id="bookCheckin" required/></div>
+              <div class="form-group"><label for="bookCheckout">Check-out</label><input type="date" id="bookCheckout" required/></div>
+            </div>
+            <div class="form-group">
+              <label for="bookGuests">Guests</label>
+              <select id="bookGuests">
+                <option value="1">1 Guest</option><option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option><option value="4">4 Guests</option><option value="5">5+ Guests</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-gradient" style="width:100%;margin-top:16px;padding:16px" onclick="goToStep(2)">Next Step →</button>
+          </div>
+
+          <!-- Step 2: Room -->
+          <div class="book-step-panel" data-step="2" style="display:none">
+            <h3 style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:#ffffff;margin-bottom:20px">Select Room</h3>
+            <div class="room-select-grid">
+              <div class="room-select-card" data-slug="neon-studio" data-name="Neon Studio" data-price="2899">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&q=85&fit=crop&fm=webp" alt="Neon Studio" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Neon Studio</h4><p>2 guests · 22 m²</p><span class="price">₹2,899 / night</span></div>
+              </div>
+              <div class="room-select-card" data-slug="sunset-suite" data-name="Sunset Suite" data-price="4200">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=400&q=85&fit=crop&fm=webp" alt="Sunset Suite" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Sunset Suite</h4><p>2 guests · 35 m²</p><span class="price">₹4,200 / night</span></div>
+              </div>
+              <div class="room-select-card" data-slug="family-paradise" data-name="Family Paradise" data-price="5800">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&q=85&fit=crop&fm=webp" alt="Family Paradise" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Family Paradise</h4><p>4 guests · 45 m²</p><span class="price">₹5,800 / night</span></div>
+              </div>
+              <div class="room-select-card" data-slug="penthouse-loft" data-name="Penthouse Loft" data-price="8500">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=400&q=85&fit=crop&fm=webp" alt="Penthouse Loft" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Penthouse Loft</h4><p>2 guests · 65 m²</p><span class="price">₹8,500 / night</span></div>
+              </div>
+              <div class="room-select-card" data-slug="ocean-view-deluxe" data-name="Ocean View Deluxe" data-price="6200">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&q=85&fit=crop&fm=webp" alt="Ocean View Deluxe" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Ocean View Deluxe</h4><p>3 guests · 40 m²</p><span class="price">₹6,200 / night</span></div>
+              </div>
+              <div class="room-select-card" data-slug="solo-pod" data-name="Solo Pod" data-price="1999">
+                <div class="room-select-thumb"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=400&q=85&fit=crop&fm=webp" alt="Solo Pod" loading="lazy"/></div>
+                <div class="room-select-info"><h4>Solo Pod</h4><p>1 guest · 14 m²</p><span class="price">₹1,999 / night</span></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:16px">
+              <button type="button" class="btn btn-ghost" style="flex:1;padding:16px" onclick="goToStep(1)">← Back</button>
+              <button type="button" class="btn btn-gradient" style="flex:1;padding:16px" onclick="goToStep(3)">Next Step →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Confirm -->
+          <div class="book-step-panel" data-step="3" style="display:none">
+            <h3 style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:#ffffff;margin-bottom:20px">Guest Details</h3>
+            <div class="form-row">
+              <div class="form-group"><label for="bookName">Full Name</label><input type="text" id="bookName" placeholder="Your name" required/></div>
+              <div class="form-group"><label for="bookPhone">Phone</label><input type="tel" id="bookPhone" placeholder="9876543210" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required/></div>
+            </div>
+            <div class="form-group"><label for="bookEmail">Email</label><input type="email" id="bookEmail" placeholder="you@gmail.com" required/></div>
+            <div class="form-group"><label for="bookPromo">Promo Code (optional)</label><input type="text" id="bookPromo" placeholder="e.g. NEON40"/></div>
+            <div style="display:flex;gap:12px;margin-top:16px">
+              <button type="button" class="btn btn-ghost" style="flex:1;padding:16px" onclick="goToStep(2)">← Back</button>
+              <button type="submit" class="btn btn-gradient" style="flex:1;padding:16px">Confirm Booking →</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="book-summary reveal">
+        <div class="book-summary-img">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=85&fit=crop&fm=webp" alt="Neon Palms coastal view" loading="lazy"/>
+        </div>
+        <div class="book-summary-body">
+        <h3>Booking Summary</h3>
+        <div class="summary-row"><span>Room</span><span id="summaryRoom">—</span></div>
+        <div class="summary-row"><span>Rate</span><span id="summaryPrice">—</span></div>
+        <div class="summary-row"><span>Breakfast</span><span>Included ✓</span></div>
+        <div class="summary-row"><span>Cancellation</span><span>Free 48h</span></div>
+        <div class="summary-row total"><span>Estimated Total</span><span id="summaryTotal">—</span></div>
+        <p style="font-size:12px;color:var(--text-muted);margin-top:16px;line-height:1.5">Taxes included. No payment charged until confirmation email.</p>
+        <a href="rooms.html" style="display:block;text-align:center;margin-top:16px;font-size:13px;color:var(--pink);font-weight:600">Compare all rooms →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

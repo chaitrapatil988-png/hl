@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Palms — Boutique Hotel, Kochi</title>
+  <meta name="description" content="Neon Palms is Kochi's boldest boutique hotel. Retro vibes, rooftop pool, instant booking."/>
+  <meta name="theme-color" content="#FF6B9D"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='24'%3E🌴%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    html, body { width: 100% !important; overflow-x: hidden !important; }
+  </style>
+</head>
+<body data-page="home">
+
+<div id="site-nav"></div>
+
+<main id="main">
+
+<header class="hero">
+  <div class="hero-slideshow">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=85&fit=crop');"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=85&fit=crop');"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=85&fit=crop');"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1920&q=85&fit=crop');"></div>
+  </div>
+  <div class="hero-bg"></div>
+  <div class="hero-shapes">
+    <span class="hero-shape"></span>
+    <span class="hero-shape"></span>
+    <span class="hero-shape"></span>
+  </div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <span class="hero-badge reveal">✨ Kochi's Most Stylish Stay</span>
+    <h1 class="hero-title display reveal">Neon Palms</h1>
+    <p class="hero-sub reveal" style="color:#2878d5;">Retro vibes · Rooftop pool · Instant booking — Fort Kochi's boldest boutique hotel.</p>
+    <div class="hero-stats reveal" style="color:#0ea5e9;">
+      <div class="hero-stat"><div class="hero-stat-num display" style="color:#0ea5e9;">60+</div><div class="hero-stat-label">Designer Rooms</div></div>
+      <div class="hero-stat"><div class="hero-stat-num display" style="color:#0ea5e9;">4.9</div><div class="hero-stat-label">Guest Rating</div></div>
+      <div class="hero-stat"><div class="hero-stat-num display" style="color:#0ea5e9;">24/7</div><div class="hero-stat-label">Concierge</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- BOOKING CARD -->
+<section class="booking-card reveal" aria-label="Book your stay">
+  <div class="booking-inner">
+    <div class="booking-field">
+      <label>Check-in</label>
+      <input type="date" id="checkin"/>
+    </div>
+    <div class="booking-field">
+      <label>Check-out</label>
+      <input type="date" id="checkout"/>
+    </div>
+    <div class="booking-field">
+      <label>Guests</label>
+      <select id="guests">
+        <option value="1">1 Guest</option>
+        <option value="2" selected>2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+        <option value="5">5+ Guests</option>
+      </select>
+    </div>
+    <button class="booking-submit" type="button">Check Availability</button>
+  </div>
+</section>
+
+<!-- PHOTO MARQUEE -->
+<div class="photo-marquee reveal" aria-label="Hotel photo highlights">
+  <div class="photo-marquee-track">
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=560&q=85&fit=crop&fm=webp" alt="Coastal view" loading="lazy"/><span>Arabian Sea Views</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=560&q=85&fit=crop&fm=webp" alt="Rooftop pool" loading="lazy"/><span>Infinity Pool</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=560&q=85&fit=crop&fm=webp" alt="Fine dining" loading="lazy"/><span>Neon Kitchen</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=560&q=85&fit=crop&fm=webp" alt="Designer room" loading="lazy"/><span>Designer Rooms</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=560&q=85&fit=crop&fm=webp" alt="Spa" loading="lazy"/><span>Glow Spa</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=560&q=85&fit=crop&fm=webp" alt="Sky bar" loading="lazy"/><span>Sky Bar</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=560&q=85&fit=crop&fm=webp" alt="Sunset" loading="lazy"/><span>Golden Hour</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=560&q=85&fit=crop&fm=webp" alt="Lobby" loading="lazy"/><span>Grand Lobby</span></figure>
+    <!-- duplicate set for seamless loop -->
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Arabian Sea Views</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Infinity Pool</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Neon Kitchen</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Designer Rooms</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Glow Spa</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Sky Bar</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Golden Hour</span></figure>
+    <figure class="photo-marquee-item"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=560&q=85&fit=crop&fm=webp" alt="" loading="lazy" aria-hidden="true"/><span>Grand Lobby</span></figure>
+  </div>
+</div>
+
+<div class="stats-band">
+  <div class="stats-grid">
+    <div class="stat-item reveal"><div class="stat-num">15+</div><div class="stat-label">Years of Hospitality</div></div>
+    <div class="stat-item reveal"><div class="stat-num">60+</div><div class="stat-label">Designer Rooms</div></div>
+    <div class="stat-item reveal"><div class="stat-num">4.9</div><div class="stat-label">Average Rating</div></div>
+    <div class="stat-item reveal"><div class="stat-num">12K+</div><div class="stat-label">Guests Hosted</div></div>
+  </div>
+</div>
+
+<!-- ABOUT PREVIEW -->
+<section class="about">
+  <div class="container">
+    <div class="about-preview">
+      <div class="about-preview-images reveal-left">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=85&fit=crop&fm=webp" alt="Hotel exterior" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=400&q=85&fit=crop&fm=webp" alt="Hotel lobby" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400&q=85&fit=crop&fm=webp" alt="Reception" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&q=85&fit=crop&fm=webp" alt="Suite interior" loading="lazy" class="about-preview-wide"/>
+      </div>
+      <div class="reveal-right">
+        <span class="section-tag">About Neon Palms</span>
+        <h2 class="section-title">Where Retro Meets the Arabian Sea</h2>
+        <p class="section-desc" style="max-width:100%">Steps from Fort Kochi's heritage lanes, Neon Palms blends 80s tropical flair with five-star comfort. Neon-lit lounges, artisan cocktails, award-winning dining, and rooms that feel like a permanent vacation — all minutes from the beach.</p>
+        <div class="about-features">
+          <div class="about-feat"><span class="about-feat-icon">🛎️</span> 24/7 Concierge</div>
+          <div class="about-feat"><span class="about-feat-icon">🍳</span> Free Breakfast</div>
+          <div class="about-feat"><span class="about-feat-icon">📶</span> High-Speed Wi-Fi</div>
+          <div class="about-feat"><span class="about-feat-icon">🅿️</span> Free Parking</div>
+        </div>
+        <a class="btn btn-gradient" href="about.html" style="margin-top:24px">Our Full Story →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section style="background:#ffffff !important; color: #111827 !important;">
+  <div class="container">
+    <span class="section-tag reveal" style="color: #a855f7 !important;">Experiences</span>
+    <h2 class="section-title reveal" style="color: #111827 !important;">Unforgettable Moments</h2>
+    <p class="section-desc reveal" style="color: #374151 !important;">From sunrise yoga to midnight cocktails — every experience is designed to delight.</p>
+    <div class="experience-grid reveal-stagger">
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=85&fit=crop&fm=webp" alt="Rooftop pool" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Rooftop Infinity Pool</h3><p style="color:#374151 !important;">Panoramic Fort Kochi views, poolside bar, and golden-hour swims until 10 PM daily.</p></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=85&fit=crop&fm=webp" alt="Fine dining" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Neon Kitchen</h3><p style="color:#374151 !important;">Kerala seafood, open-fire grills, and live jazz every Friday at our award-winning restaurant.</p></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=85&fit=crop&fm=webp" alt="Spa wellness" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Glow Spa &amp; Yoga</h3><p style="color:#374151 !important;">Ayurvedic rituals, aromatherapy massages, and sunrise yoga sessions on the pool deck.</p></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=700&q=85&fit=crop&fm=webp" alt="Sky bar" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Sky Bar &amp; Lounge</h3><p style="color:#374151 !important;">Craft cocktails, DJ nights, and the best sunset views in all of Kochi.</p></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=85&fit=crop&fm=webp" alt="Sunset cruise" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Sunset Backwater Cruise</h3><p style="color:#374151 !important;">Private boat tours through Kerala's serene backwaters — book via concierge.</p></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-img"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=85&fit=crop&fm=webp" alt="Events" loading="lazy"/></div>
+        <div class="experience-body" style="color:#111827 !important;"><h3 style="color:#111827 !important;">Weddings &amp; Events</h3><p style="color:#374151 !important;">Grand ballrooms and rooftop venues for up to 400 guests with full planning support.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE BANNER -->
+<div class="img-banner reveal" style="margin:80px auto">
+  <div class="img-banner-bg" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1400&q=85&fit=crop&fm=webp'); background-color: rgba(0,0,0,0.55); background-blend-mode: overlay;"></div>
+  <div class="img-banner-content">
+    <h2 style="color:#ffffff !important; text-shadow: 0 2px 12px rgba(0,0,0,0.6) !important;">Members Save Up to 40%</h2>
+    <p style="color:#ffffff !important; text-shadow: 0 1px 8px rgba(0,0,0,0.5) !important;">Create a free account to unlock Neon Rewards, member-only rates, early check-in, and exclusive packages.</p>
+    <a class="btn btn-gradient" href="login.html?tab=signup">Create Free Account →</a>
+  </div>
+</div>
+
+<!-- ROOMS -->
+<section class="rooms">
+  <div class="container">
+    <div class="rooms-header reveal">
+      <div>
+        <span class="section-tag">Featured Rooms</span>
+        <h2 class="section-title">Pick Your Vibe</h2>
+        <p class="section-desc">Six distinct room types — each with its own personality, colour palette, and coastal view.</p>
+      </div>
+      <a class="btn btn-navy" href="rooms.html">View All 6 Rooms →</a>
+    </div>
+    <div class="rooms-scroll">
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=85&fit=crop&fm=webp" alt="Neon Studio" loading="lazy"/><span class="room-price-tag">From ₹2,899</span></div>
+        <div class="room-body"><h3 class="room-name">Neon Studio</h3><div class="room-meta"><span>👤 2</span><span>📐 22 m²</span></div><button class="room-book" type="button" data-room="neon-studio">Book Now</button></div>
+      </article>
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=85&fit=crop&fm=webp" alt="Sunset Suite" loading="lazy"/><span class="room-price-tag">From ₹4,200</span></div>
+        <div class="room-body"><h3 class="room-name">Sunset Suite</h3><div class="room-meta"><span>👤 2</span><span>📐 35 m²</span></div><button class="room-book" type="button" data-room="sunset-suite">Book Now</button></div>
+      </article>
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=85&fit=crop&fm=webp" alt="Family Paradise" loading="lazy"/><span class="room-price-tag">From ₹5,800</span></div>
+        <div class="room-body"><h3 class="room-name">Family Paradise</h3><div class="room-meta"><span>👤 4</span><span>📐 45 m²</span></div><button class="room-book" type="button" data-room="family-paradise">Book Now</button></div>
+      </article>
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=85&fit=crop&fm=webp" alt="Penthouse" loading="lazy"/><span class="room-price-tag">From ₹8,500</span></div>
+        <div class="room-body"><h3 class="room-name">Penthouse Loft</h3><div class="room-meta"><span>👤 2</span><span>📐 65 m²</span></div><button class="room-book" type="button" data-room="penthouse-loft">Book Now</button></div>
+      </article>
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=85&fit=crop&fm=webp" alt="Ocean View Deluxe" loading="lazy"/><span class="room-price-tag">From ₹6,200</span></div>
+        <div class="room-body"><h3 class="room-name">Ocean View Deluxe</h3><div class="room-meta"><span>👤 3</span><span>📐 40 m²</span></div><button class="room-book" type="button" data-room="ocean-view-deluxe">Book Now</button></div>
+      </article>
+      <article class="room-card reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&q=85&fit=crop&fm=webp" alt="Solo Pod" loading="lazy"/><span class="room-price-tag">From ₹1,999</span></div>
+        <div class="room-body"><h3 class="room-name">Solo Pod</h3><div class="room-meta"><span>👤 1</span><span>📐 14 m²</span></div><button class="room-book" type="button" data-room="solo-pod">Book Now</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES SHOWCASE -->
+<section class="home-amenities">
+  <div class="container">
+    <div class="home-amenities-header">
+      <div>
+        <span class="section-tag reveal">Facilities</span>
+        <h2 class="section-title reveal">World-Class Amenities</h2>
+        <p class="section-desc reveal">Everything you need for a relaxed coastal stay, from rooftop swims to wellness rituals and all-day dining.</p>
+      </div>
+      <a class="btn btn-navy reveal" href="amenities.html">Explore Amenities</a>
+    </div>
+    <div class="amenity-showcase">
+      <div class="amenity-showcase-card reveal">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=85&fit=crop&fm=webp" alt="Pool" loading="lazy"/>
+        <div class="amenity-showcase-text"><h3>Infinity Pool</h3><p>Open 6 AM – 10 PM · All guests welcome</p></div>
+      </div>
+      <div class="amenity-showcase-card reveal">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=85&fit=crop&fm=webp" alt="Spa" loading="lazy"/>
+        <div class="amenity-showcase-text"><h3>Glow Spa</h3><p>Ayurvedic treatments &amp; wellness rituals</p></div>
+      </div>
+      <div class="amenity-showcase-card reveal">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=85&fit=crop&fm=webp" alt="Restaurant" loading="lazy"/>
+        <div class="amenity-showcase-text"><h3>Neon Kitchen</h3><p>Fine dining &amp; tropical breakfast buffet</p></div>
+      </div>
+      <div class="amenity-showcase-card reveal">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=85&fit=crop&fm=webp" alt="Gym" loading="lazy"/>
+        <div class="amenity-showcase-text"><h3>Fitness Zone</h3><p>24-hour gym &amp; yoga classes</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- OFFERS -->
+<section class="offers">
+  <div class="container">
+    <span class="section-tag reveal">Hot Deals</span>
+    <h2 class="section-title reveal">Summer Promotions</h2>
+    <div class="offers-grid">
+      <div class="offer-card reveal" style="background-image:linear-gradient(160deg,rgba(255,107,157,0.9),rgba(232,77,130,0.9)),url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80&fit=crop&fm=webp');background-size:cover"><span class="offer-tag">Popular</span><h3 class="offer-title">Weekend Escape</h3><p class="offer-desc">2 nights + breakfast + rooftop dinner</p><div class="offer-price">₹9,999 <small>/ couple</small></div></div>
+      <div class="offer-card reveal" style="background-image:linear-gradient(160deg,rgba(0,212,170,0.9),rgba(0,184,148,0.9)),url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80&fit=crop&fm=webp');background-size:cover"><span class="offer-tag">Family</span><h3 class="offer-title">Monsoon Bonanza</h3><p class="offer-desc">One week + kids club &amp; spa credits</p><div class="offer-price">₹42,000 <small>/ week</small></div></div>
+      <div class="offer-card reveal" style="background-image:linear-gradient(160deg,rgba(255,179,71,0.9),rgba(245,158,11,0.9)),url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80&fit=crop&fm=webp');background-size:cover"><span class="offer-tag">Romantic</span><h3 class="offer-title">Honeymoon Glow-Up</h3><p class="offer-desc">Suite upgrade + sunset cruise</p><div class="offer-price">₹18,500 <small>/ 3 nights</small></div></div>
+    </div>
+    <div style="text-align:center;margin-top:32px"><a class="btn btn-gradient" href="offers.html">See All Offers →</a></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container">
+    <span class="section-tag reveal">Why Neon Palms</span>
+    <h2 class="section-title reveal">Built for Modern Travellers</h2>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">⚡</div><h3 class="why-name">Instant Booking</h3><p class="why-desc">Check dates, pick rooms, and confirm in seconds from any device.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🎨</div><h3 class="why-name">Bold Design</h3><p class="why-desc">Every corner is Instagram-ready with curated retro-tropical interiors.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🔐</div><h3 class="why-name">Secure Accounts</h3><p class="why-desc"><a href="login.html" style="color:var(--pink)">Sign in</a> to manage bookings, rewards, wishlists &amp; support.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🌊</div><h3 class="why-name">Coastal Location</h3><p class="why-desc">Minutes from Fort Kochi beach, Chinese nets, and heritage cafes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="container">
+    <span class="section-tag reveal">Guest Reviews</span>
+    <h2 class="section-title reveal">What They Say</h2>
+    <div class="reviews-grid">
+      <blockquote class="review-card reveal"><div class="review-stars">★★★★★</div><p class="review-text">"Absolutely obsessed with the vibe! The Penthouse Loft was stunning and the rooftop pool at sunset was pure magic."</p><footer class="review-author"><div class="review-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=85&fit=crop&fm=webp" alt="Ananya Reddy" loading="lazy"/></div><div><div class="review-name">Ananya Reddy</div><div class="review-role">Hyderabad</div></div></footer></blockquote>
+      <blockquote class="review-card reveal"><div class="review-stars">★★★★★</div><p class="review-text">"The neon aesthetic is so unique. Booking online took 30 seconds. The Sky Bar alone is worth the trip."</p><footer class="review-author"><div class="review-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=85&fit=crop&fm=webp" alt="David & Meera" loading="lazy"/></div><div><div class="review-name">David & Meera</div><div class="review-role">Bangalore</div></div></footer></blockquote>
+      <blockquote class="review-card reveal"><div class="review-stars">★★★★☆</div><p class="review-text">"Perfect location near Fort Kochi. Immaculate rooms and incredible breakfast. Already planning our return!"</p><footer class="review-author"><div class="review-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=85&fit=crop&fm=webp" alt="Suresh Kumar" loading="lazy"/></div><div><div class="review-name">Suresh Kumar</div><div class="review-role">Chennai</div></div></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<div class="partners-band reveal">
+  <div class="partners-grid">
+    <span class="partner-item">TRIPADVISOR</span>
+    <span class="partner-item">BOOKING.COM</span>
+    <span class="partner-item">MAKE MY TRIP</span>
+    <span class="partner-item">GO IBIBO</span>
+    <span class="partner-item">AGODA</span>
+  </div>
+</div>
+
+<div class="cta-band reveal">
+  <h2>Ready for Your Coastal Escape?</h2>
+  <p>Book direct for the best rates, free breakfast, and exclusive member perks.</p>
+  <a class="btn" href="book.html">Book Your Stay →</a>
+</div>
+
+</main>
+
+<div id="site-footer"></div>
+
+<div class="live-banner" id="liveBanner">
+  <span class="live-dot"></span> 🔥 Best price! <strong><span id="viewerCount">47</span> people</strong> viewing
+  <button id="liveBannerClose" aria-label="Dismiss">✕</button>
+</div>
+
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Apply mobile styles with maximum priority!
+  (function() {
+    function applyStyles() {
+      const isMobile = window.innerWidth <= 768;
+      const isSmallMobile = window.innerWidth <= 480;
+      const isTinyMobile = window.innerWidth <= 360;
+      
+      const navWrap = document.querySelector('.nav-wrap');
+      if (navWrap) {
+        navWrap.style.setProperty('position', 'fixed', 'important');
+        navWrap.style.setProperty('top', isMobile ? (isTinyMobile ? '6px' : isSmallMobile ? '8px' : '10px') : '16px', 'important');
+        navWrap.style.setProperty('left', '0', 'important');
+        navWrap.style.setProperty('right', '0', 'important');
+        navWrap.style.setProperty('padding', isMobile ? (isTinyMobile ? '0 6px' : isSmallMobile ? '0 8px' : '0 10px') : '0 16px', 'important');
+        navWrap.style.setProperty('width', '100%', 'important');
+        navWrap.style.setProperty('max-width', '100%', 'important');
+        navWrap.style.setProperty('display', 'flex', 'important');
+        navWrap.style.setProperty('justify-content', 'center', 'important');
+        navWrap.style.setProperty('z-index', '100', 'important');
+      }
+
+      const navPill = document.querySelector('.nav-pill');
+      if (navPill) {
+        navPill.style.setProperty('width', '100%', 'important');
+        navPill.style.setProperty('max-width', '1100px', 'important');
+        navPill.style.setProperty('padding', isMobile ? (isTinyMobile ? '4px 6px' : isSmallMobile ? '5px 8px' : '6px 10px') : '10px 14px', 'important');
+        navPill.style.setProperty('border-radius', isMobile ? (isSmallMobile ? '12px' : '14px') : '16px', 'important');
+        navPill.style.setProperty('gap', isMobile ? (isSmallMobile ? '5px' : '6px') : '12px', 'important');
+        navPill.style.setProperty('display', 'flex', 'important');
+        navPill.style.setProperty('align-items', 'center', 'important');
+        navPill.style.setProperty('justify-content', 'space-between', 'important');
+      }
+
+      const navLogoImg = document.querySelector('.nav-logo-img');
+      if (navLogoImg) {
+        navLogoImg.style.setProperty('max-height', isMobile ? (isTinyMobile ? '40px' : isSmallMobile ? '45px' : '50px') : '70px', 'important');
+        navLogoImg.style.setProperty('height', 'auto', 'important');
+        navLogoImg.style.setProperty('width', 'auto', 'important');
+        navLogoImg.style.setProperty('display', 'block', 'important');
+      }
+
+      const navLinks = document.querySelector('.nav-links');
+      if (navLinks) {
+        navLinks.style.setProperty('display', isMobile ? 'none' : 'flex', 'important');
+      }
+
+      const navBtnGradient = document.querySelector('.nav-actions .btn-gradient');
+      if (navBtnGradient) {
+        navBtnGradient.style.setProperty('display', isMobile ? 'none' : 'inline-flex', 'important');
+      }
+
+      const navBtnGhost = document.querySelector('.nav-actions .btn-ghost');
+      if (navBtnGhost) {
+        navBtnGhost.style.setProperty('padding', isMobile ? (isTinyMobile ? '3px 7px' : isSmallMobile ? '4px 8px' : '6px 10px') : '8px 14px', 'important');
+        navBtnGhost.style.setProperty('font-size', isMobile ? (isTinyMobile ? '8px' : isSmallMobile ? '9px' : '11px') : '11px', 'important');
+      }
+
+      const navToggle = document.querySelector('.nav-toggle');
+      if (navToggle) {
+        navToggle.style.setProperty('display', isMobile ? 'flex' : 'none', 'important');
+        navToggle.style.setProperty('align-items', 'center', 'important');
+        navToggle.style.setProperty('justify-content', 'center', 'important');
+        navToggle.style.setProperty('width', isMobile ? (isTinyMobile ? '30px' : isSmallMobile ? '32px' : '36px') : '44px', 'important');
+        navToggle.style.setProperty('height', isMobile ? (isTinyMobile ? '30px' : isSmallMobile ? '32px' : '36px') : '44px', 'important');
+        navToggle.style.setProperty('font-size', isMobile ? (isTinyMobile ? '15px' : isSmallMobile ? '16px' : '18px') : '20px', 'important');
+        navToggle.style.setProperty('padding', '0', 'important');
+      }
+
+      const pageHero = document.querySelector('.page-hero');
+      if (pageHero) {
+        pageHero.style.setProperty('padding-top', isMobile ? (isTinyMobile ? '90px' : isSmallMobile ? '100px' : '110px') : '160px', 'important');
+        pageHero.style.setProperty('padding-left', isMobile ? (isTinyMobile ? '10px' : isSmallMobile ? '12px' : '16px') : '24px', 'important');
+        pageHero.style.setProperty('padding-right', isMobile ? (isTinyMobile ? '10px' : isSmallMobile ? '12px' : '16px') : '24px', 'important');
+      }
+    }
+
+    applyStyles();
+    window.addEventListener('resize', applyStyles);
+    window.addEventListener('load', applyStyles);
+  })();
+</script>
+</body>
+</html>

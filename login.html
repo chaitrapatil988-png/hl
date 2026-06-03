@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign In & Create Account — Neon Palms Hotel</title>
+  <meta name="description" content="Sign in or create your Neon Palms guest or staff account. Manage bookings, rewards, and profile."/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='24'%3E🌴%3C/text%3E%3C/svg%3E"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body data-page="login" class="auth-body">
+
+<div id="site-nav"></div>
+
+<main id="main" class="auth-split">
+
+  <aside class="auth-visual" aria-hidden="true">
+    <div class="auth-slideshow">
+      <div class="auth-slide active"></div>
+      <div class="auth-slide"></div>
+      <div class="auth-slide"></div>
+      <div class="auth-slide"></div>
+    </div>
+    <div class="auth-visual-content reveal">
+      <h2>Your Gateway to Paradise</h2>
+      <p>Join thousands of guests who book, manage stays, and unlock exclusive rewards at Kochi's most vibrant boutique hotel.</p>
+      <ul class="auth-perks">
+        <li>Instant online booking &amp; free cancellation</li>
+        <li>Members earn Neon Rewards on every stay</li>
+        <li>Save wishlists &amp; favourite rooms</li>
+        <li>24/7 guest support from your dashboard</li>
+        <li>Staff portal for reservations &amp; housekeeping</li>
+      </ul>
+    </div>
+    <div class="auth-slide-dots">
+      <button class="auth-dot active" type="button" aria-label="Slide 1"></button>
+      <button class="auth-dot" type="button" aria-label="Slide 2"></button>
+      <button class="auth-dot" type="button" aria-label="Slide 3"></button>
+      <button class="auth-dot" type="button" aria-label="Slide 4"></button>
+    </div>
+  </aside>
+
+  <div class="auth-main">
+    <header class="auth-page-header reveal">
+      <div>
+        <p class="auth-page-kicker">Secure Guest Portal</p>
+        <h1>Sign in to Neon Palms</h1>
+      </div>
+    </header>
+
+    <div class="auth-card-wide reveal" id="authFormsWrap" style="position:relative;">
+      <div class="auth-header">
+        <div class="logo-row" style="padding-left:56px;">
+          <button class="back-btn" onclick="window.goBack()" aria-label="Go back" style="
+            position:absolute;
+            top:20px;
+            left:20px;
+            background:rgba(16,185,129,0.1);
+            border:2px solid #10b981;
+            font-size:28px;
+            cursor:pointer;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width:48px;
+            height:48px;
+            border-radius:12px;
+            transition:all 0.2s;
+            color:#0f172a;
+            z-index:10;
+          " onmouseover="this.style.background='#10b981'; this.style.color='white'" onmouseout="this.style.background='rgba(16,185,129,0.1)'; this.style.color='#0f172a'">←</button>
+          <a href="index.html"><img class="auth-card-logo" src="image (1) (2).webp" alt="Neon Palms logo"/></a>
+        </div>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="panel-login" type="button">Sign In</button>
+        <button class="auth-tab" data-tab="panel-signup" type="button">Create Account</button>
+      </div>
+
+      <!-- SIGN IN -->
+      <div class="auth-panel active" id="panel-login">
+        <form id="loginForm" novalidate>
+          <p style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:12px;letter-spacing:0.05em">I AM SIGNING IN AS</p>
+          <div class="role-select" style="margin-bottom:16px">
+            <div class="role-option selected" data-role="guest" tabindex="0"><span>👤</span>Guest</div>
+            <div class="role-option" data-role="staff" tabindex="0"><span>🛎️</span>Staff</div>
+            <div class="role-option" data-role="admin" tabindex="0"><span>⚙️</span>Admin</div>
+          </div>
+
+          <div class="form-group">
+<label for="loginEmail">Email Address <span class="required-star">*</span></label>
+                <input type="email" id="loginEmail" name="email" placeholder="you@gmail.com" autocomplete="email" required/>
+            <span class="form-error">Please enter a valid email address.</span>
+          </div>
+          <div class="form-group">
+            <label for="loginPass">Password <span class="required-star">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="loginPass" name="password" placeholder="Enter your password" autocomplete="current-password" required/>
+              <button type="button" class="password-toggle" aria-label="Show password">👁️</button>
+            </div>
+            <span class="form-error">Please enter your password.</span>
+          </div>
+          <a class="forgot-link" href="404.html">Forgot password?</a>
+          <button type="submit" class="btn btn-gradient" style="width:100%;padding:16px">Sign In to Dashboard →</button>
+        </form>
+
+        <div class="auth-divider">or continue with</div>
+        <div class="social-login">
+          <a class="social-btn" href="404.html">🔵 Google</a>
+          <a class="social-btn" href="404.html">📘 Facebook</a>
+        </div>
+      </div>
+
+      <!-- CREATE ACCOUNT -->
+      <div class="auth-panel" id="panel-signup">
+        <form id="signupForm" novalidate>
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="signupFirst">First Name <span class="required-star">*</span></label>
+              <input type="text" id="signupFirst" placeholder="Arjun" autocomplete="given-name" required/>
+              <span class="form-error">Please enter your first name.</span>
+            </div>
+            <div class="form-group">
+              <label for="signupLast">Last Name <span class="required-star">*</span></label>
+              <input type="text" id="signupLast" placeholder="Sharma" autocomplete="family-name" required/>
+              <span class="form-error">Please enter your last name.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+<label for="signupEmail">Email Address <span class="required-star">*</span></label>
+                        <input type="email" id="signupEmail" placeholder="you@gmail.com" autocomplete="email" required/>
+            <span class="form-error">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupPhone">Mobile Number <span class="required-star">*</span></label>
+            <input type="tel" id="signupPhone" placeholder="+91 98765 43210" autocomplete="tel" required/>
+            <p class="form-hint">We'll send booking confirmations via SMS</p>
+            <span class="form-error">Please enter a valid 10-digit phone number.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupCountry">Country <span class="required-star">*</span></label>
+            <select id="signupCountry" required style="width:100%;padding:14px 18px;border:2px solid var(--cream-dark);border-radius:var(--radius-sm);font-family:'Poppins',sans-serif;background:var(--cream)">
+              <option value="">Select country</option>
+              <option>India</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>UAE</option>
+              <option>Other</option>
+            </select>
+            <span class="form-error">Please select your country.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupPass">Create Password <span class="required-star">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="signupPass" placeholder="Min. 8 characters" autocomplete="new-password" required minlength="8"/>
+              <button type="button" class="password-toggle" aria-label="Show password">👁️</button>
+            </div>
+            <div class="password-strength"><div class="password-strength-bar" id="strengthBar"></div></div>
+            <p class="password-strength-label" id="strengthLabel">Use 8+ chars, uppercase, lowercase, number &amp; special character</p>
+            <span class="form-error">Password does not meet requirements.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupConfirm">Confirm Password <span class="required-star">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="signupConfirm" placeholder="Re-enter password" autocomplete="new-password" required/>
+              <button type="button" class="password-toggle" aria-label="Show password">👁️</button>
+            </div>
+            <span class="form-error">Passwords do not match.</span>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="signupTerms" required/>
+            <span>I agree to the <a href="404.html">Terms of Service</a> and <a href="404.html">Privacy Policy</a></span>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" id="signupNews"/>
+            <span>Send me exclusive offers and Neon Palms news</span>
+          </label>
+
+          <button type="submit" class="btn btn-gradient" style="width:100%;padding:16px;margin-top:8px">Create My Account →</button>
+        </form>
+
+        <div class="auth-divider">or continue with</div>
+        <div class="social-login">
+          <a class="social-btn" href="404.html">🔵 Google</a>
+          <a class="social-btn" href="404.html">📘 Facebook</a>
+        </div>
+      </div>
+
+      <div class="auth-footer-links">
+        <a href="book.html" style="color:var(--teal-dark);font-weight:600;font-size:13px">Book without account</a>
+      </div>
+    </div>
+
+    <div class="auth-card-wide auth-success" id="authSuccess">
+      <div class="auth-success-icon">✓</div>
+      <h2 style="font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--navy)">Welcome, <span id="successName">Guest</span>!</h2>
+      <p style="color:var(--text-muted);margin:12px 0 24px">Your account has been created. Redirecting to your dashboard…</p>
+      <a class="btn btn-gradient" href="dashboard.html">Go to Dashboard →</a>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
